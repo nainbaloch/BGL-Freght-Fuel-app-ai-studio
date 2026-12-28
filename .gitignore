@@ -1,0 +1,13 @@
+bin/
+obj/
+Logs/
+*.user
+*.suo
+.vs/
+
+# Build artifacts / data / archives (restored per cleanup request 2026-11-06)
+*.sqlite3
+*.db
+*.zip
+*.bak
+publish/
